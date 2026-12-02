@@ -85,7 +85,7 @@
 			{
 				"command" : 2,
 				"file" : 1,
-				"line" : 26,
+				"line" : 27,
 				"parent" : 0
 			},
 			{
@@ -573,13 +573,13 @@
 			{
 				"command" : 15,
 				"file" : 1,
-				"line" : 27,
+				"line" : 28,
 				"parent" : 0
 			},
 			{
 				"command" : 16,
 				"file" : 1,
-				"line" : 25,
+				"line" : 26,
 				"parent" : 0
 			},
 			{
@@ -997,7 +997,7 @@
 				"role" : "flags"
 			},
 			{
-				"fragment" : "/subsystem:console",
+				"fragment" : "/subsystem:windows",
 				"role" : "flags"
 			},
 			{

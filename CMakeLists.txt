@@ -20,7 +20,8 @@ find_package(PCL REQUIRED COMPONENTS
     filters
 )
 
-add_executable(MarkerStitcher main.cpp)
+add_executable(MarkerStitcher WIN32 main.cpp)
+
 
 target_include_directories(MarkerStitcher PRIVATE ${PCL_INCLUDE_DIRS})
 target_link_libraries(MarkerStitcher PRIVATE ${PCL_LIBRARIES})
